@@ -1,2 +1,2 @@
 # RealCam
-RealCam: Real-Time Camera-Controlled Generative Rendering from a Single Video
+RealCam: Real-Time Novel-View Video Generation with Interactive Camera Control
